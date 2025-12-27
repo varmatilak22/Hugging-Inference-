@@ -1,0 +1,6 @@
+requests
+huggingface_hub
+fastapi
+uvicorn
+streamlit
+dotenv
